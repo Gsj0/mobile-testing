@@ -59,5 +59,7 @@ npx playwright test
 
 ## Links
 
+- X post: https://x.com/usifZcs/status/2133852197532106887
+- Write-up: https://dev.to/usifz/the-menu-button-is-20-pixels-what-mobile-testing-catches-that-desktop-misses-4mf
 - Repository: https://github.com/Gsj0/mobile-testing
 - Tags: #QA #MobileTesting #Testing
